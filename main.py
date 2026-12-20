@@ -1,20 +1,19 @@
-"""A birthday excuse with the confidence of a man holding cake."""
+"""An urgent dispatch from the dog, typed with one paw."""
 
 import os
 
-EXCUSE = (
-    "I didn't forget your birthday; I remembered it so hard last "
-    "Tuesday that I celebrated early, alone, with a whole cake, and "
-    "honestly assumed the cake would tell you."
+MESSAGE = (
+    "urgent: the mailman survived again, I hid one shoe as evidence, "
+    "and I sat on the cat. he knows what he did. also dinner?"
 )
 
 
 def main():
     if os.path.isdir("/output"):
         with open("/output/entry.txt", "w", encoding="utf-8") as handle:
-            handle.write(EXCUSE)
+            handle.write(MESSAGE)
     else:
-        print(EXCUSE)
+        print(MESSAGE)
 
 
 if __name__ == "__main__":
