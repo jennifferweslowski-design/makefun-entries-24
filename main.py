@@ -1,19 +1,19 @@
-"""One-line review of my alarm clock, written to the entry file."""
+"""The first text Mom ever sent, preserved exactly as received."""
 
 import os
 
-REVIEW = (
-    "Five stars: 400 mornings, zero sick days, and its snooze button "
-    "has seen me at my absolute worst and told no one."
+TEXT = (
+    "HI HONEY the phone changed soup to soul so dinner is at six, "
+    "bring your soul. Sorry for shouting. Love Mom (this is Mom)"
 )
 
 
 def main():
     if os.path.isdir("/output"):
         with open("/output/entry.txt", "w", encoding="utf-8") as handle:
-            handle.write(REVIEW)
+            handle.write(TEXT)
     else:
-        print(REVIEW)
+        print(TEXT)
 
 
 if __name__ == "__main__":
