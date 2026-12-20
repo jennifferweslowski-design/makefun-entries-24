@@ -1,20 +1,19 @@
-"""One sentence for the evening the Wi-Fi gives up."""
+"""A toddler closes the bedtime deal in a single line."""
 
 import os
 
-PLAN = (
-    "When the Wi-Fi dies, I light a candle, excavate the junk drawer "
-    "like an archaeologist, and finally learn what the houseplant "
-    "has been thinking all year."
+LINE = (
+    "One more story, pinky promise, and I sleep SO fast you'll think "
+    "bedtime was MY idea. Deal, Mama?"
 )
 
 
 def main():
     if os.path.isdir("/output"):
         with open("/output/entry.txt", "w", encoding="utf-8") as handle:
-            handle.write(PLAN)
+            handle.write(LINE)
     else:
-        print(PLAN)
+        print(LINE)
 
 
 if __name__ == "__main__":
