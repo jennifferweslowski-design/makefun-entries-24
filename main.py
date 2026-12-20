@@ -1,19 +1,20 @@
-"""The alarm clock finally texts back after the fifth snooze."""
+"""One sentence for the evening the Wi-Fi gives up."""
 
 import os
 
-TEXT = (
-    "Fifth snooze. I have sent your 9 a.m. meeting a photo of you "
-    "drooling into the pillow and said you are 'circling back.'"
+PLAN = (
+    "When the Wi-Fi dies, I light a candle, excavate the junk drawer "
+    "like an archaeologist, and finally learn what the houseplant "
+    "has been thinking all year."
 )
 
 
 def main():
     if os.path.isdir("/output"):
         with open("/output/entry.txt", "w", encoding="utf-8") as handle:
-            handle.write(TEXT)
+            handle.write(PLAN)
     else:
-        print(TEXT)
+        print(PLAN)
 
 
 if __name__ == "__main__":
