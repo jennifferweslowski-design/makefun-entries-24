@@ -1,19 +1,19 @@
-"""An urgent dispatch from the dog, typed with one paw."""
+"""The alarm clock finally texts back after the fifth snooze."""
 
 import os
 
-MESSAGE = (
-    "urgent: the mailman survived again, I hid one shoe as evidence, "
-    "and I sat on the cat. he knows what he did. also dinner?"
+TEXT = (
+    "Fifth snooze. I have sent your 9 a.m. meeting a photo of you "
+    "drooling into the pillow and said you are 'circling back.'"
 )
 
 
 def main():
     if os.path.isdir("/output"):
         with open("/output/entry.txt", "w", encoding="utf-8") as handle:
-            handle.write(MESSAGE)
+            handle.write(TEXT)
     else:
-        print(MESSAGE)
+        print(TEXT)
 
 
 if __name__ == "__main__":
