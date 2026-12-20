@@ -1,19 +1,20 @@
-"""The first text Mom ever sent, preserved exactly as received."""
+"""A birthday excuse with the confidence of a man holding cake."""
 
 import os
 
-TEXT = (
-    "HI HONEY the phone changed soup to soul so dinner is at six, "
-    "bring your soul. Sorry for shouting. Love Mom (this is Mom)"
+EXCUSE = (
+    "I didn't forget your birthday; I remembered it so hard last "
+    "Tuesday that I celebrated early, alone, with a whole cake, and "
+    "honestly assumed the cake would tell you."
 )
 
 
 def main():
     if os.path.isdir("/output"):
         with open("/output/entry.txt", "w", encoding="utf-8") as handle:
-            handle.write(TEXT)
+            handle.write(EXCUSE)
     else:
-        print(TEXT)
+        print(EXCUSE)
 
 
 if __name__ == "__main__":
